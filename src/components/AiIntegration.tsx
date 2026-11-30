@@ -22,6 +22,15 @@ const layers: Layer[] = [
     caption: 'Asked how to learn the portal, the agent lays out a phased roadmap across system health, tenants and core workflows.',
   },
   {
+    src: '/img/ai-legislation-rag.png',
+    alt: 'Portal agent chat answering legislation questions from a Northern Ireland property law RAG search, citing the Private Tenancies (NI) Order 2006 with statutory text and source URLs',
+    width: 3836,
+    height: 2160,
+    title: 'Legislation it reads and cites',
+    body: 'The agent is wired to a RAG search over Northern Ireland property and housing legislation. Ask about tenant rights, deposits or notice to quit and it pulls the relevant statutory text — Property (NI) Order 1997, Private Tenancies (NI) Order 2006, the Housing Acts and more — then cites the Act, Article or Section with its legislation.gov.uk source. If a search turns up nothing, it says so rather than inventing a provision.',
+    caption: 'Asked to show sections of the Private Tenancies (NI) Order 2006, the agent pulls statutory chunks from the RAG corpus and cites each article straight back.',
+  },
+  {
     src: '/img/ai-what-can-it-do.png',
     alt: 'Portal agent listing its capability areas, from organizations and users to work orders and invoices',
     width: 3454,
