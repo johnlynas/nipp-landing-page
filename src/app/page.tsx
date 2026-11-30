@@ -104,7 +104,7 @@ const audiences = [
   },
   {
     title: 'AI Agents',
-    body: 'Your AI tooling gets first-class access too — a built-in agent, an MCP server and a skill file let agents read and act on the portal safely, within role permissions.',
+    body: 'Your AI tooling gets first-class access too — a built-in agent with RAG search over NI property legislation, an MCP server and a skill file let agents read and act on the portal safely, within role permissions.',
   },
 ];
 

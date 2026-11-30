@@ -106,9 +106,10 @@ export default function AiIntegration() {
             AI Integration
           </h2>
           <p className="mt-4 max-w-[65ch] leading-relaxed text-slate-600">
-            Property NI speaks the language of modern AI tooling. A built-in agent, an MCP server
-            and a skill file let the portal plug straight into the AI ecosystem — no glue code, no
-            custom integrations per client.
+            Property NI speaks the language of modern AI tooling. A built-in agent wired to a RAG
+            search over Northern Ireland property legislation, an MCP server and a skill file let
+            the portal plug straight into the AI ecosystem — no glue code, no custom integrations
+            per client.
           </p>
         </Reveal>
 
